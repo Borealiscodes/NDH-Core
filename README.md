@@ -1,3 +1,35 @@
+# NDH-CORE — Archival Notice & Epistemic Boundary Disclosure
+
+> **Repository Status: ARCHIVED (Historical Lineage Preserved Below)**  
+> **Companion Audit:** See [`Neuro-symbolic-Audit.md`](./Neuro-symbolic-Audit.md) (*Silicon, Symbol, and Myth: Auditing Bare-Metal Engineering, Neuro-Symbolic Verification, and the Limits of AI-Assisted Reconstruction*).
+
+---
+
+## 1. Honoring Lineage & What NDH-CORE Got Right
+
+This repository (`3,414` commits) is preserved intact as a historical record of **contextual survival engineering** developed under acute cognitive, medical, and cross-border duress. Before retiring its custom geometric ontology (*curvature-first governance*, *holonomy-stable return paths*, *manifold traversal*), we explicitly record what this architecture got right:
+
+1. **Human Dignity & Accessibility as Non-Negotiable Invariants:** Grounding technical and analytical workflows in **shape-first revelation**, **accessibility-first embodiment**, and **dignity-first rendering** prevented punitive institutional framing and preserved survivor agency across fragmented sessions.
+2. **Strict Rendering Progression (`Ethics → Interpretation → Embodiment → Governance`):** Insisting that ethical and human-rights constraints precede procedural or institutional interpretation successfully counteracted positive-law laundering and bureaucratic erasure.
+3. **Externalized Continuity in Stateless Systems:** Using structured progression rules and pinned sequences allowed an unrepresented, neurodivergent researcher to maintain cognitive orientation across hundreds of stateless chat windows without relying on vendor memory.
+
+---
+
+## 2. Why NDH-CORE Is Archived: Geometric Intuitions vs. Black-Box APIs
+
+While differential geometry, manifold analysis, and holonomy play a legitimate, rigorous role in **open-weights mechanistic interpretability** (where researchers can directly inspect residual streams, hidden-state trajectories, and Jacobian eigenspectra), applying geometric metaphors inside **closed commercial LLM chat interfaces** introduces a critical epistemic gap:
+
+* **Lossy Projections Over Frozen Weights:** Autoregressive LLMs operating over text prompts generate **lossy next-token projections**, not topological manifold traversals. When prompted with geometric terminology (*curvature*, *holonomy*, *manifolds*), a commercial model simulates geometric coherence through lexical pattern-matching rather than executing differential geometry.
+* **Zero Access to Latent Manifolds or Open Weights:** Proprietary cloud APIs and consumer chat wrappers do not expose model weights, pre-softmax logits, or hidden-state activations. Without white-box telemetry, geometric terminology inside a prompt cannot inspect or constrain the model's internal geometry.
+* **The Literacy & Opacity Trap:** Even when rooted in valid geometric intuition, wrapping practical governance rules or legal-documentation workflows in dense differential-geometry metaphors risks obscuring primary facts—creating misunderstandings for both human readers and uncalibrated LLM parsers.
+
+Accordingly, `NDH-CORE` is archived to preserve its historical lineage, while active work transitions to **plain-language witness records (`Level 0`)** and **deterministic, zero-dependency local verification** (documented in [`Neuro-symbolic-Audit.md`](./Neuro-symbolic-Audit.md)).
+
+---
+
+*(Original NDH-CORE v1.0 README preserved verbatim below for historical and architectural provenance.)*
+
+
 # **NDH‑CORE README**  
 ### *Curvature‑First Governance Layer of the Constellation*
 
